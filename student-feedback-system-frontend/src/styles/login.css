@@ -1,0 +1,71 @@
+/* Login.css */
+
+body {
+  margin: 0;
+  font-family: 'Kanit', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #ffe29a, #ffa99f, #ff719a);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-form {
+  background: #fff8e1;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  border: 2px solid #ffd54f;
+}
+
+.login-title {
+  margin-bottom: 25px;
+  text-align: center;
+  color: #c62828;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #fdd835;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: #fffde7;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.login-input:focus {
+  border-color: #f9a825;
+  outline: none;
+  box-shadow: 0 0 5px #fdd835;
+}
+
+.login-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1565c0;
+  color: #ffeb3b;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-button:hover {
+  background-color: #0d47a1;
+}
+
+  
